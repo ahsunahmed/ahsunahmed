@@ -1,4 +1,4 @@
-![Web Designer | Developer](https://pbs.twimg.com/profile_banners/1512897250699079680/1649587162/1080x360)
+![Ahsun's Banner Img](Frontier AI Contributions Banner.png)
 ## Hi there 👋, I am Ahsun
 ### AI Data Operations | Aspirant DevOps and Cloud Engineer
 
