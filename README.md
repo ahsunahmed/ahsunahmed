@@ -1,4 +1,4 @@
-![Ahsun's Banner Img]([Frontier AI Contributions Banner.png](https://postimg.cc/YLSH8B9S))
+([Frontier AI Contributions Banner.png](https://postimg.cc/YLSH8B9S))
 ## Hi there 👋, I am Ahsun
 ### AI Data Operations | Aspirant DevOps and Cloud Engineer
 
