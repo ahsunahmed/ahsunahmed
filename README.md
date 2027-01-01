@@ -1,4 +1,4 @@
-([Frontier AI Contributions Banner.png](https://postimg.cc/YLSH8B9S))
+([Frontier AI Contributions Banner.png]([https://postimg.cc/YLSH8B9S](https://raw.githubusercontent.com/ahsunahmed/ahsunahmed/refs/heads/main/Frontier%20AI%20Contributions%20Banner.png))
 ## Hi there 👋, I am Ahsun
 ### AI Data Operations | Aspirant DevOps and Cloud Engineer
 
